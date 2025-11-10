@@ -1,16 +1,47 @@
-# React + Vite
+# 🎯 Goal Grid – Visual Progress Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A minimalist **ReactJS productivity app** that turns your goals into an interactive 6×6 grid — each tile representing a goal you can update, rename, and complete with smooth animations and persistent tracking.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🧩 Features
 
-## React Compiler
+- ✅ **6×6 Goal Grid:** Each tile represents a goal and cycles through three states:
+  - 🩶 *Incomplete* (Gray)
+  - 💛 *In Progress* (Yellow)
+  - 💚 *Complete* (Green)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- ✏️ **Rename Goals:** Click on a goal’s label to rename it instantly.  
+- 📊 **Live Progress Tracker:** A progress bar at the top updates dynamically as you complete goals.  
+- 💾 **Persistent Storage:** All goal names and states are saved in **localStorage** — your progress stays even after refreshing.  
+- 🔁 **Reset All Button:** Clear all goals and start fresh in one click.  
+- 🌗 **Light/Dark Mode:** Toggle between light and dark themes effortlessly.  
+- 💫 **Smooth Animations:** Built with **Framer Motion** for fluid tile transitions and hover effects.  
+- 🎨 **Clean Responsive UI:** Designed with **TailwindCSS**, pastel gradients, rounded cards, and soft shadows.  
+- ⚡ **No Backend Needed:** 100% frontend — works entirely in the browser.  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- **ReactJS (Vite)** — fast frontend framework  
+- **TailwindCSS** — for styling and responsiveness  
+- **Framer Motion** — for animations  
+- **LocalStorage API** — for persistence  
+
+---
+
+## 🚀 How to Run Locally
+
+```bash
+# Clone this repository
+git clone https://github.com/Nishantt1602/goal-grid.git
+
+# Go into the project folder
+cd goal-grid
+
+# Install dependencies
+npm install
+
+# Run the app
+npm run dev
